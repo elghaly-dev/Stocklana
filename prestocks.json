@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T22:23:01.464Z",
-  "completed_at": "2026-12-20T22:23:05.276Z",
+  "fetched_at": "2026-12-21T01:33:55.572Z",
+  "completed_at": "2026-12-21T01:33:58.995Z",
   "sources": {
     "prestocks": "https://prestocks.com/api/prestocks",
     "jupiter": "https://api.jup.ag/price/v3",
@@ -10,7 +10,7 @@
     ]
   },
   "last_attempt": {
-    "at": "2026-12-20T22:23:01.464Z",
+    "at": "2026-12-21T01:33:55.572Z",
     "ok": true
   },
   "tokens": [
@@ -20,44 +20,44 @@
       "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
       "external_url": "https://www.prestocks.com/anthropic",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 103.32300000000001,
-        "tokenPrice": 103.58114352992148,
-        "markValuation": 1867283132530,
-        "impliedValuation": 1871948377047,
-        "supply": 48939.84424609
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 103.506,
+        "tokenPrice": 103.92413176123517,
+        "markValuation": 1870590361446,
+        "impliedValuation": 1878146959540,
+        "supply": 48939.84155117
       },
-      "premium": 0.0024984130340919286,
+      "premium": 0.004039686213699323,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
-          "status": "DIFF",
-          "prestocks": 103.58114352992148,
-          "jupiter": 98.53254346216558,
-          "diff": 0.05123789451040062,
-          "jupiter_block_id": 483965638,
+          "status": "MATCH",
+          "prestocks": 103.92413176123517,
+          "jupiter": 104.24536684918348,
+          "diff": -0.0030815286823543397,
+          "jupiter_block_id": 484019120,
           "scaled_ui_config": {
             "multiplier": 1,
             "newMultiplier": 10,
             "newMultiplierEffectiveAt": "2026-11-05T04:02:00Z"
           },
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
-          "prestocks": 48939.84424609,
-          "onchain": 48939.84424609,
-          "slot": 483966316,
+          "prestocks": 48939.84155117,
+          "onchain": 48939.84155117,
+          "slot": 484019372,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:01.781Z"
+          "fetched_at": "2026-12-21T01:33:56.141Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966317,
+          "slot": 484019372,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:01.893Z"
+          "fetched_at": "2026-12-21T01:33:56.287Z"
         }
       }
     },
@@ -67,44 +67,44 @@
       "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
       "external_url": "https://www.prestocks.com/spacex",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 129.39000000000001,
-        "tokenPrice": 130.1206733893977,
-        "markValuation": 1696446666667,
-        "impliedValuation": 1706026606661,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 129.428,
+        "tokenPrice": 129.867830496139,
+        "markValuation": 1696944888889,
+        "impliedValuation": 1702711555394,
         "supply": 36593.225928629996
       },
-      "premium": 0.005647062287639448,
+      "premium": 0.003398263869788476,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "DIFF",
-          "prestocks": 130.1206733893977,
-          "jupiter": 128.06690409564945,
-          "diff": 0.016036690417801758,
-          "jupiter_block_id": 483778551,
+          "prestocks": 129.867830496139,
+          "jupiter": 127.70475979881448,
+          "diff": 0.01693805854012176,
+          "jupiter_block_id": 483977950,
           "scaled_ui_config": {
             "multiplier": 1,
             "newMultiplier": 5,
             "newMultiplierEffectiveAt": "2026-06-10T04:30:00Z"
           },
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 36593.225928629996,
           "onchain": 36593.22592863,
-          "slot": 483966317,
+          "slot": 484019373,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.080Z"
+          "fetched_at": "2026-12-21T01:33:56.452Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966318,
+          "slot": 484019373,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.117Z"
+          "fetched_at": "2026-12-21T01:33:56.468Z"
         }
       }
     },
@@ -114,40 +114,40 @@
       "mint": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB",
       "external_url": "https://www.prestocks.com/anduril",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 126.80373473,
-        "tokenPrice": 122.42377941246124,
-        "markValuation": 120383292465,
-        "impliedValuation": 116225107037,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 126.51398913,
+        "tokenPrice": 116.1151085484461,
+        "markValuation": 120108217528,
+        "impliedValuation": 110235862546,
         "supply": 10938.9556297
       },
-      "premium": -0.03454121699857571,
+      "premium": -0.08219549990529884,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 122.42377941246124,
-          "jupiter": 122.42377941246124,
+          "prestocks": 116.1151085484461,
+          "jupiter": 116.1151085484461,
           "diff": 0,
-          "jupiter_block_id": 483965533,
+          "jupiter_block_id": 484000401,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 10938.9556297,
           "onchain": 10938.9556297,
-          "slot": 483966319,
+          "slot": 484019373,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.318Z"
+          "fetched_at": "2026-12-21T01:33:56.633Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966319,
+          "slot": 484019373,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.356Z"
+          "fetched_at": "2026-12-21T01:33:56.649Z"
         }
       }
     },
@@ -157,40 +157,40 @@
       "mint": "PrefHVWKEPEPjWTb2PtLoTuhyXXA8sfPqM4pXeCcb9v",
       "external_url": "https://www.prestocks.com/crusoe",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 202.97793682,
-        "tokenPrice": 199.80376200847493,
-        "markValuation": 30451686965,
-        "impliedValuation": 29975482609,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 202.8015731,
+        "tokenPrice": 199.81881544916968,
+        "markValuation": 30425228066,
+        "impliedValuation": 29977740995,
         "supply": 1424.999823289
       },
-      "premium": -0.015638028749597077,
+      "premium": -0.01470776387597128,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 199.80376200847493,
-          "jupiter": 199.80376200847493,
+          "prestocks": 199.81881544916968,
+          "jupiter": 199.81881544916968,
           "diff": 0,
-          "jupiter_block_id": 483798396,
+          "jupiter_block_id": 483968403,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 1424.999823289,
           "onchain": 1424.999823289,
-          "slot": 483966320,
+          "slot": 484019374,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.544Z"
+          "fetched_at": "2026-12-21T01:33:56.815Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966320,
+          "slot": 484019374,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.582Z"
+          "fetched_at": "2026-12-21T01:33:56.830Z"
         }
       }
     },
@@ -200,40 +200,40 @@
       "mint": "PreDc2cmtrna6MC8z6pYMoQJbbJGAuimCK3AxQ81ZpQ",
       "external_url": "https://www.prestocks.com/databricks",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 304.33272402,
-        "tokenPrice": 284.23126878003643,
-        "markValuation": 228550267051,
-        "impliedValuation": 213454312523,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 304.79298213,
+        "tokenPrice": 280.0051083142317,
+        "markValuation": 228895915434,
+        "impliedValuation": 210280516125,
         "supply": 950
       },
-      "premium": -0.06605091616320091,
+      "premium": -0.08132691783958401,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 284.23126878003643,
-          "jupiter": 284.23126878003643,
+          "prestocks": 280.0051083142317,
+          "jupiter": 280.0051083142317,
           "diff": 0,
-          "jupiter_block_id": 483545741,
+          "jupiter_block_id": 483968472,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 950,
           "onchain": 950,
-          "slot": 483966321,
+          "slot": 484019375,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.775Z"
+          "fetched_at": "2026-12-21T01:33:56.995Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966321,
+          "slot": 484019375,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:02.813Z"
+          "fetched_at": "2026-12-21T01:33:57.010Z"
         }
       }
     },
@@ -243,40 +243,40 @@
       "mint": "Preyed6v4a4aEdqssFTHqVWmTKgrWG8Yi33KSztpJU1",
       "external_url": "https://www.prestocks.com/elevenlabs",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 145.42287085,
-        "tokenPrice": 130.67939319803267,
-        "markValuation": 29524761524,
-        "impliedValuation": 26531438265,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 144.9788641,
+        "tokenPrice": 130.69853587812278,
+        "markValuation": 29434616189,
+        "impliedValuation": 26535324745,
         "supply": 799.999912299
       },
-      "premium": -0.10138348641992401,
-      "premium_flag": "CHEAP vs mark",
+      "premium": -0.09849937996498093,
+      "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 130.67939319803267,
-          "jupiter": 130.67939319803267,
+          "prestocks": 130.69853587812278,
+          "jupiter": 130.69853587812278,
           "diff": 0,
-          "jupiter_block_id": 483703608,
+          "jupiter_block_id": 483968093,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 799.999912299,
           "onchain": 799.999912299,
-          "slot": 483966322,
+          "slot": 484019376,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.002Z"
+          "fetched_at": "2026-12-21T01:33:57.177Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966322,
+          "slot": 484019376,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.040Z"
+          "fetched_at": "2026-12-21T01:33:57.193Z"
         }
       }
     },
@@ -286,40 +286,40 @@
       "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
       "external_url": "https://www.prestocks.com/figureai",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 166.82668921,
-        "tokenPrice": 160.06487422904092,
-        "markValuation": 36372719907,
-        "impliedValuation": 34898461780,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 166.30762654,
+        "tokenPrice": 157.68693553230247,
+        "markValuation": 36259550238,
+        "impliedValuation": 34380006977,
         "supply": 3012.588322281
       },
-      "premium": -0.04053197370863948,
+      "premium": -0.05183581286709116,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 160.06487422904092,
-          "jupiter": 160.06487422904092,
+          "prestocks": 157.68693553230247,
+          "jupiter": 157.68693553230247,
           "diff": 0,
-          "jupiter_block_id": 483952024,
+          "jupiter_block_id": 484014531,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 3012.588322281,
           "onchain": 3012.588322281,
-          "slot": 483966323,
+          "slot": 484019377,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.228Z"
+          "fetched_at": "2026-12-21T01:33:57.358Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966323,
+          "slot": 484019377,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.265Z"
+          "fetched_at": "2026-12-21T01:33:57.373Z"
         }
       }
     },
@@ -329,40 +329,40 @@
       "mint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
       "external_url": "https://www.prestocks.com/higgsfield",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 572.98241265,
-        "tokenPrice": 533.7510314756953,
-        "markValuation": 15683030201,
-        "impliedValuation": 14609232956,
-        "supply": 719.918741105
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 571.93415194,
+        "tokenPrice": 533.6491163040607,
+        "markValuation": 15654338388,
+        "impliedValuation": 14606443449,
+        "supply": 719.918740708
       },
-      "premium": -0.06846873535413167,
+      "premium": -0.0669395864997333,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 533.7510314756953,
-          "jupiter": 533.7510314756953,
+          "prestocks": 533.6491163040607,
+          "jupiter": 533.6491163040607,
           "diff": 0,
-          "jupiter_block_id": 483963315,
+          "jupiter_block_id": 484009378,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
-          "prestocks": 719.918741105,
-          "onchain": 719.918741105,
-          "slot": 483966324,
+          "prestocks": 719.918740708,
+          "onchain": 719.918740708,
+          "slot": 484019378,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.454Z"
+          "fetched_at": "2026-12-21T01:33:57.540Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966325,
+          "slot": 484019378,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.491Z"
+          "fetched_at": "2026-12-21T01:33:57.556Z"
         }
       }
     },
@@ -372,40 +372,40 @@
       "mint": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua",
       "external_url": "https://www.prestocks.com/kalshi",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 985.91885257,
-        "tokenPrice": 897.5136841729367,
-        "markValuation": 36981895856,
-        "impliedValuation": 33665810843,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 985.12087613,
+        "tokenPrice": 897.6901010058117,
+        "markValuation": 36951963695,
+        "impliedValuation": 33672428253,
         "supply": 904.82355388
       },
-      "premium": -0.08966779382158796,
+      "premium": -0.08875131696290506,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 897.5136841729367,
-          "jupiter": 897.5136841729367,
+          "prestocks": 897.6901010058117,
+          "jupiter": 897.6901010058117,
           "diff": 0,
-          "jupiter_block_id": 483955625,
+          "jupiter_block_id": 484011985,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 904.82355388,
           "onchain": 904.82355388,
-          "slot": 483966325,
+          "slot": 484019378,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.678Z"
+          "fetched_at": "2026-12-21T01:33:57.721Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966326,
+          "slot": 484019378,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.723Z"
+          "fetched_at": "2026-12-21T01:33:57.735Z"
         }
       }
     },
@@ -415,40 +415,40 @@
       "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
       "external_url": "https://www.prestocks.com/neuralink",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 383.78425014,
-        "tokenPrice": 409.31661544821867,
-        "markValuation": 73108999730,
-        "impliedValuation": 77972788923,
-        "supply": 2116.434485145
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 383.86527022,
+        "tokenPrice": 406.9240806361536,
+        "markValuation": 73124433654,
+        "impliedValuation": 77517022886,
+        "supply": 2116.426520048
       },
-      "premium": 0.06652791327133611,
+      "premium": 0.060070061568576305,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
-          "status": "DIFF",
-          "prestocks": 409.31661544821867,
-          "jupiter": 415.36439449357357,
-          "diff": -0.014560176860437313,
-          "jupiter_block_id": 483966282,
+          "status": "MATCH",
+          "prestocks": 406.9240806361536,
+          "jupiter": 406.9240806361536,
+          "diff": 0,
+          "jupiter_block_id": 484019140,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
-          "prestocks": 2116.434485145,
-          "onchain": 2116.434485145,
-          "slot": 483966326,
+          "prestocks": 2116.426520048,
+          "onchain": 2116.426520048,
+          "slot": 484019379,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.911Z"
+          "fetched_at": "2026-12-21T01:33:57.902Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966326,
+          "slot": 484019379,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:03.948Z"
+          "fetched_at": "2026-12-21T01:33:57.917Z"
         }
       }
     },
@@ -458,44 +458,44 @@
       "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
       "external_url": "https://www.prestocks.com/openai",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 984.7848224323137,
-        "tokenPrice": 1149.8631978821943,
-        "markValuation": 1240837275788,
-        "impliedValuation": 1448837436858,
-        "supply": 1951.390715144485
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 984.9195569890131,
+        "tokenPrice": 1270.6487899583924,
+        "markValuation": 1241007042479,
+        "impliedValuation": 1601028313090,
+        "supply": 1951.3895044455319
       },
-      "premium": 0.167628878603302,
+      "premium": 0.29010413179618344,
       "premium_flag": "RICH vs mark",
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 1149.8631978821943,
-          "jupiter": 1149.8631978821943,
-          "diff": 0,
-          "jupiter_block_id": 483966014,
+          "prestocks": 1270.6487899583924,
+          "jupiter": 1264.4576143970096,
+          "diff": 0.004896309287785172,
+          "jupiter_block_id": 484019352,
           "scaled_ui_config": {
             "multiplier": 1,
             "newMultiplier": 1.4861347,
             "newMultiplierEffectiveAt": "2026-07-17T16:30:00Z"
           },
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
-          "prestocks": 1951.390715144485,
-          "onchain": 1951.390715144,
-          "slot": 483966327,
+          "prestocks": 1951.3895044455319,
+          "onchain": 1951.389504445,
+          "slot": 484019379,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.136Z"
+          "fetched_at": "2026-12-21T01:33:58.081Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966327,
+          "slot": 484019379,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.174Z"
+          "fetched_at": "2026-12-21T01:33:58.102Z"
         }
       }
     },
@@ -505,14 +505,14 @@
       "mint": "Pre9atBqkocK1QngFy7Q7zvyQictEFpXdLi6bZ2qnYy",
       "external_url": "https://www.prestocks.com/oura",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 32.518684405,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 32.506020155,
         "tokenPrice": 28.702552124040047,
-        "markValuation": 13791758628,
+        "markValuation": 13786387492,
         "impliedValuation": 12173268327,
         "supply": 2999.563883132
       },
-      "premium": -0.11735198858085405,
+      "premium": -0.11700811150745916,
       "premium_flag": "CHEAP vs mark",
       "checks": {
         "jupiter_price": {
@@ -526,23 +526,23 @@
             "newMultiplier": 2,
             "newMultiplierEffectiveAt": "2026-11-05T04:02:00Z"
           },
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 2999.563883132,
           "onchain": 2999.563883132,
-          "slot": 483966328,
+          "slot": 484019380,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.361Z"
+          "fetched_at": "2026-12-21T01:33:58.269Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966328,
+          "slot": 484019380,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.399Z"
+          "fetched_at": "2026-12-21T01:33:58.283Z"
         }
       }
     },
@@ -552,40 +552,40 @@
       "mint": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
       "external_url": "https://www.prestocks.com/polymarket",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 108.44167544,
-        "tokenPrice": 90.64106156177225,
-        "markValuation": 12287677031,
-        "impliedValuation": 10270664721,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 108.21322682,
+        "tokenPrice": 90.57922581575647,
+        "markValuation": 12261791201,
+        "impliedValuation": 10263658027,
         "supply": 4814.52157371
       },
-      "premium": -0.1641491963860029,
+      "premium": -0.16295605927707546,
       "premium_flag": "CHEAP vs mark",
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 90.64106156177225,
-          "jupiter": 90.64106156177225,
+          "prestocks": 90.57922581575647,
+          "jupiter": 90.57922581575647,
           "diff": 0,
-          "jupiter_block_id": 483961681,
+          "jupiter_block_id": 484014904,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 4814.52157371,
           "onchain": 4814.52157371,
-          "slot": 483966329,
+          "slot": 484019381,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.586Z"
+          "fetched_at": "2026-12-21T01:33:58.448Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966329,
+          "slot": 484019381,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.623Z"
+          "fetched_at": "2026-12-21T01:33:58.465Z"
         }
       }
     },
@@ -595,40 +595,40 @@
       "mint": "Pre5Ygpr1i66wM2Jgx22KSXfqG1nzbu6MidxjWkDWht",
       "external_url": "https://www.prestocks.com/ramp",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 200.2321309,
-        "tokenPrice": 182.654711464086,
-        "markValuation": 78090531051,
-        "impliedValuation": 71235337471,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 200.28065306,
+        "tokenPrice": 179.9390945485735,
+        "markValuation": 78109454693,
+        "impliedValuation": 70176246874,
         "supply": 549.999939372
       },
-      "premium": -0.08778520888184771,
-      "premium_flag": null,
+      "premium": -0.1015652695387036,
+      "premium_flag": "CHEAP vs mark",
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 182.654711464086,
-          "jupiter": 182.654711464086,
+          "prestocks": 179.9390945485735,
+          "jupiter": 179.9390945485735,
           "diff": 0,
-          "jupiter_block_id": 483545811,
+          "jupiter_block_id": 483968507,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 549.999939372,
           "onchain": 549.999939372,
-          "slot": 483966330,
+          "slot": 484019383,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.810Z"
+          "fetched_at": "2026-12-21T01:33:58.631Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966330,
+          "slot": 484019383,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:04.847Z"
+          "fetched_at": "2026-12-21T01:33:58.648Z"
         }
       }
     },
@@ -638,40 +638,40 @@
       "mint": "PreZb5ymo1x6fUf3pgXQWd3oBNWYDwmTa6PJ17dQqng",
       "external_url": "https://www.prestocks.com/zipline",
       "prestocks": {
-        "fetched_at": "2026-12-20T22:23:01.464Z",
-        "markPrice": 127.92590109,
-        "tokenPrice": 124.3774064959933,
-        "markValuation": 19464644861,
-        "impliedValuation": 18924721464,
+        "fetched_at": "2026-12-21T01:33:55.572Z",
+        "markPrice": 127.46943962,
+        "tokenPrice": 123.20721690002988,
+        "markValuation": 19395191683,
+        "impliedValuation": 18746670540,
         "supply": 2379.999436697
       },
-      "premium": -0.02773867186997747,
+      "premium": -0.03343721234420005,
       "premium_flag": null,
       "checks": {
         "jupiter_price": {
           "status": "MATCH",
-          "prestocks": 124.3774064959933,
-          "jupiter": 124.3774064959933,
+          "prestocks": 123.20721690002988,
+          "jupiter": 123.20721690002988,
           "diff": 0,
-          "jupiter_block_id": 483575903,
+          "jupiter_block_id": 483968068,
           "scaled_ui_config": null,
-          "fetched_at": "2026-12-20T22:23:01.733Z"
+          "fetched_at": "2026-12-21T01:33:55.772Z"
         },
         "supply": {
           "status": "MATCH",
           "prestocks": 2379.999436697,
           "onchain": 2379.999436697,
-          "slot": 483966331,
+          "slot": 484019383,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:05.049Z"
+          "fetched_at": "2026-12-21T01:33:58.811Z"
         },
         "mint_exists": {
           "status": "EXISTS",
           "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
           "account_type": "mint",
-          "slot": 483966331,
+          "slot": 484019384,
           "rpc": "https://api.mainnet-beta.solana.com",
-          "fetched_at": "2026-12-20T22:23:05.087Z"
+          "fetched_at": "2026-12-21T01:33:58.829Z"
         }
       }
     }
