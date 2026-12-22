@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T17:55:02.598Z",
-  "completed_at": "2026-12-21T17:55:10.262Z",
+  "fetched_at": "2026-12-22T00:34:16.594Z",
+  "completed_at": "2026-12-22T00:34:26.423Z",
   "source": "https://api.xstocks.fi/api/v2/public",
   "fallback": "https://api.backed.fi/api/v2/public",
   "assets": [
@@ -9,26 +9,26 @@
       "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
       "asset": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.763Z",
+        "fetched_at": "2026-12-22T00:34:16.745Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/TSLAx",
         "name": "Tesla xStock",
         "underlyingSymbol": "TSLA",
         "isTradingHalted": false,
-        "currentPeriod": "market",
+        "currentPeriod": "extended",
         "solanaMint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
         "mintMatchesConfig": true
       },
       "quote": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.764Z",
+        "fetched_at": "2026-12-22T00:34:16.747Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/TSLAx/price-data",
-        "quote": 395.2115
+        "quote": 392.52
       },
       "multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.764Z",
+        "fetched_at": "2026-12-22T00:34:16.748Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/TSLAx/multiplier?network=Solana",
         "currentMultiplier": 1,
@@ -38,7 +38,7 @@
       },
       "status": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.765Z",
+        "fetched_at": "2026-12-22T00:34:16.750Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/system/status/TSLAx",
         "isMarketTradingHalted": false,
@@ -46,24 +46,24 @@
       },
       "proof_of_reserves": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.766Z",
+        "fetched_at": "2026-12-22T00:34:16.751Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/proof-of-reserves/TSLAx",
-        "coverage": 1.0018337811178295,
-        "timestamp": "2026-12-21T17:42:40.321Z",
-        "sharesHeld": "161276",
-        "circulatingSupply": "160980.79645512743849",
+        "coverage": 1.0019246895070761,
+        "timestamp": "2026-12-22T00:27:07.108Z",
+        "sharesHeld": "158176",
+        "circulatingSupply": "157872.14513879174937",
         "holdings": [
           {
             "provider": "Alpaca",
-            "quantity": "161276",
+            "quantity": "158176",
             "symbol": "TSLA"
           }
         ]
       },
       "corporate_actions": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.067Z",
+        "fetched_at": "2026-12-22T00:34:17.906Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/corporate-actions/upcoming?symbol=TSLAx&pageSize=50",
         "upcoming": [],
@@ -71,7 +71,7 @@
         "total_nodes": 0
       },
       "pending_multiplier": {
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "api_newMultiplier": null,
         "api_activationDateTime": null,
         "onchain_newMultiplier": 1,
@@ -80,7 +80,7 @@
       },
       "onchain_multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "multiplier": 1,
         "raw": {
           "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -88,13 +88,13 @@
           "newMultiplier": "1",
           "newMultiplierEffectiveTimestamp": 0
         },
-        "slot": 484291393
+        "slot": 484401975
       },
       "multiplier_check": {
         "status": "MATCH",
         "backed": 1,
         "onchain": 1,
-        "fetched_at": "2026-12-21T17:55:02.599Z"
+        "fetched_at": "2026-12-22T00:34:16.594Z"
       }
     },
     {
@@ -102,26 +102,26 @@
       "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
       "asset": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.309Z",
+        "fetched_at": "2026-12-22T00:34:18.460Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/AAPLx",
         "name": "Apple xStock",
         "underlyingSymbol": "AAPL",
         "isTradingHalted": false,
-        "currentPeriod": "market",
+        "currentPeriod": "extended",
         "solanaMint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
         "mintMatchesConfig": true
       },
       "quote": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.309Z",
+        "fetched_at": "2026-12-22T00:34:18.461Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/AAPLx/price-data",
-        "quote": 341.066
+        "quote": 342.245
       },
       "multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.310Z",
+        "fetched_at": "2026-12-22T00:34:18.462Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/AAPLx/multiplier?network=Solana",
         "currentMultiplier": 1.0038023030588032,
@@ -131,7 +131,7 @@
       },
       "status": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.310Z",
+        "fetched_at": "2026-12-22T00:34:18.462Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/system/status/AAPLx",
         "isMarketTradingHalted": false,
@@ -139,24 +139,24 @@
       },
       "proof_of_reserves": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:03.310Z",
+        "fetched_at": "2026-12-22T00:34:18.463Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/proof-of-reserves/AAPLx",
-        "coverage": 1.0017822231322302,
-        "timestamp": "2026-12-21T17:42:13.503Z",
-        "sharesHeld": "37742",
-        "circulatingSupply": "37674.855001912173345",
+        "coverage": 1.0023039819528365,
+        "timestamp": "2026-12-22T00:26:37.679Z",
+        "sharesHeld": "37717",
+        "circulatingSupply": "37630.300466844570826",
         "holdings": [
           {
             "provider": "Alpaca",
-            "quantity": "37742",
+            "quantity": "37717",
             "symbol": "AAPL"
           }
         ]
       },
       "corporate_actions": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.406Z",
+        "fetched_at": "2026-12-22T00:34:19.827Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/corporate-actions/upcoming?symbol=AAPLx&pageSize=50",
         "upcoming": [],
@@ -164,7 +164,7 @@
         "total_nodes": 3
       },
       "pending_multiplier": {
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "api_newMultiplier": null,
         "api_activationDateTime": null,
         "onchain_newMultiplier": 1.0038023030588032,
@@ -173,7 +173,7 @@
       },
       "onchain_multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "multiplier": 1.0038023030588032,
         "raw": {
           "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -181,13 +181,13 @@
           "newMultiplier": "1.0038023030588032",
           "newMultiplierEffectiveTimestamp": 1794447000
         },
-        "slot": 484291393
+        "slot": 484401975
       },
       "multiplier_check": {
         "status": "MATCH",
         "backed": 1.0038023030588032,
         "onchain": 1.0038023030588032,
-        "fetched_at": "2026-12-21T17:55:02.599Z"
+        "fetched_at": "2026-12-22T00:34:16.594Z"
       }
     },
     {
@@ -195,26 +195,26 @@
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "asset": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.622Z",
+        "fetched_at": "2026-12-22T00:34:21.188Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/NVDAx",
         "name": "NVIDIA xStock",
         "underlyingSymbol": "NVDA",
         "isTradingHalted": false,
-        "currentPeriod": "market",
+        "currentPeriod": "extended",
         "solanaMint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
         "mintMatchesConfig": true
       },
       "quote": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.622Z",
+        "fetched_at": "2026-12-22T00:34:21.188Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/NVDAx/price-data",
-        "quote": 141.9495
+        "quote": 141.425
       },
       "multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.622Z",
+        "fetched_at": "2026-12-22T00:34:21.189Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/NVDAx/multiplier?network=Solana",
         "currentMultiplier": 1.0028200945446666,
@@ -224,7 +224,7 @@
       },
       "status": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.623Z",
+        "fetched_at": "2026-12-22T00:34:21.190Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/system/status/NVDAx",
         "isMarketTradingHalted": false,
@@ -232,24 +232,24 @@
       },
       "proof_of_reserves": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:04.623Z",
+        "fetched_at": "2026-12-22T00:34:21.190Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/proof-of-reserves/NVDAx",
-        "coverage": 1.000855463993968,
-        "timestamp": "2026-12-21T17:49:12.795Z",
-        "sharesHeld": "1106012.24989831",
-        "circulatingSupply": "1105066.9049501995159",
+        "coverage": 1.0008627746701397,
+        "timestamp": "2026-12-22T00:32:12.510Z",
+        "sharesHeld": "1106336",
+        "circulatingSupply": "1105382.3041471611222",
         "holdings": [
           {
             "provider": "Alpaca",
-            "quantity": "1106012.24989831",
+            "quantity": "1106336",
             "symbol": "NVDA"
           }
         ]
       },
       "corporate_actions": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:05.654Z",
+        "fetched_at": "2026-12-22T00:34:21.821Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/corporate-actions/upcoming?symbol=NVDAx&pageSize=50",
         "upcoming": [],
@@ -257,7 +257,7 @@
         "total_nodes": 4
       },
       "pending_multiplier": {
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "api_newMultiplier": null,
         "api_activationDateTime": null,
         "onchain_newMultiplier": 1.0028200945446666,
@@ -266,7 +266,7 @@
       },
       "onchain_multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "multiplier": 1.0028200945446666,
         "raw": {
           "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -274,13 +274,13 @@
           "newMultiplier": "1.0028200945446666",
           "newMultiplierEffectiveTimestamp": 1796175000
         },
-        "slot": 484291393
+        "slot": 484401975
       },
       "multiplier_check": {
         "status": "MATCH",
         "backed": 1.0028200945446666,
         "onchain": 1.0028200945446666,
-        "fetched_at": "2026-12-21T17:55:02.599Z"
+        "fetched_at": "2026-12-22T00:34:16.594Z"
       }
     },
     {
@@ -288,26 +288,26 @@
       "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
       "asset": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:06.942Z",
+        "fetched_at": "2026-12-22T00:34:23.037Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/GOOGLx",
         "name": "Alphabet xStock",
         "underlyingSymbol": "GOOGL",
         "isTradingHalted": false,
-        "currentPeriod": "market",
+        "currentPeriod": "extended",
         "solanaMint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
         "mintMatchesConfig": true
       },
       "quote": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:06.943Z",
+        "fetched_at": "2026-12-22T00:34:23.038Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/GOOGLx/price-data",
-        "quote": 290.705
+        "quote": 291.075
       },
       "multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:06.943Z",
+        "fetched_at": "2026-12-22T00:34:23.038Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/GOOGLx/multiplier?network=Solana",
         "currentMultiplier": 1.0029181453141018,
@@ -317,7 +317,7 @@
       },
       "status": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:06.943Z",
+        "fetched_at": "2026-12-22T00:34:23.039Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/system/status/GOOGLx",
         "isMarketTradingHalted": false,
@@ -325,24 +325,24 @@
       },
       "proof_of_reserves": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:06.943Z",
+        "fetched_at": "2026-12-22T00:34:23.039Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/proof-of-reserves/GOOGLx",
-        "coverage": 1.0013667533792345,
-        "timestamp": "2026-12-21T17:49:06.010Z",
-        "sharesHeld": "232353",
-        "circulatingSupply": "232035.86419850308642",
+        "coverage": 1.0014062869573095,
+        "timestamp": "2026-12-22T00:32:06.247Z",
+        "sharesHeld": "232369",
+        "circulatingSupply": "232042.68140360295625",
         "holdings": [
           {
             "provider": "Alpaca",
-            "quantity": "232353",
+            "quantity": "232369",
             "symbol": "GOOGL"
           }
         ]
       },
       "corporate_actions": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:07.981Z",
+        "fetched_at": "2026-12-22T00:34:24.066Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/corporate-actions/upcoming?symbol=GOOGLx&pageSize=50",
         "upcoming": [],
@@ -350,7 +350,7 @@
         "total_nodes": 3
       },
       "pending_multiplier": {
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "api_newMultiplier": null,
         "api_activationDateTime": null,
         "onchain_newMultiplier": 1.0029181453141018,
@@ -359,7 +359,7 @@
       },
       "onchain_multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "multiplier": 1.0029181453141018,
         "raw": {
           "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -367,13 +367,13 @@
           "newMultiplier": "1.0029181453141018",
           "newMultiplierEffectiveTimestamp": 1796434200
         },
-        "slot": 484291393
+        "slot": 484401975
       },
       "multiplier_check": {
         "status": "MATCH",
         "backed": 1.0029181453141018,
         "onchain": 1.0029181453141018,
-        "fetched_at": "2026-12-21T17:55:02.599Z"
+        "fetched_at": "2026-12-22T00:34:16.594Z"
       }
     },
     {
@@ -381,26 +381,26 @@
       "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
       "asset": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:08.207Z",
+        "fetched_at": "2026-12-22T00:34:24.646Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/SPYx",
         "name": "SP500 xStock",
         "underlyingSymbol": "SPY",
         "isTradingHalted": false,
-        "currentPeriod": "market",
+        "currentPeriod": "extended",
         "solanaMint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
         "mintMatchesConfig": true
       },
       "quote": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:08.207Z",
+        "fetched_at": "2026-12-22T00:34:24.647Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/SPYx/price-data",
-        "quote": 730.782
+        "quote": 731.419
       },
       "multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:08.207Z",
+        "fetched_at": "2026-12-22T00:34:24.647Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/assets/SPYx/multiplier?network=Solana",
         "currentMultiplier": 1.0097654634480615,
@@ -410,7 +410,7 @@
       },
       "status": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:08.207Z",
+        "fetched_at": "2026-12-22T00:34:24.647Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/system/status/SPYx",
         "isMarketTradingHalted": false,
@@ -418,24 +418,24 @@
       },
       "proof_of_reserves": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:08.208Z",
+        "fetched_at": "2026-12-22T00:34:24.647Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/proof-of-reserves/SPYx",
-        "coverage": 1.0074536625145254,
-        "timestamp": "2026-12-21T17:44:15.064Z",
-        "sharesHeld": "117765.99856414",
-        "circulatingSupply": "116894.70488419814101",
+        "coverage": 1.0053355370933532,
+        "timestamp": "2026-12-22T00:28:29.505Z",
+        "sharesHeld": "117564.99856414",
+        "circulatingSupply": "116941.05522624449954",
         "holdings": [
           {
             "provider": "Alpaca",
-            "quantity": "117765.99856414",
+            "quantity": "117564.99856414",
             "symbol": "SPY"
           }
         ]
       },
       "corporate_actions": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:09.278Z",
+        "fetched_at": "2026-12-22T00:34:25.322Z",
         "host": "api.xstocks.fi",
         "source": "https://api.xstocks.fi/api/v2/public/corporate-actions/upcoming?symbol=SPYx&pageSize=50",
         "upcoming": [],
@@ -443,7 +443,7 @@
         "total_nodes": 4
       },
       "pending_multiplier": {
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "api_newMultiplier": null,
         "api_activationDateTime": null,
         "onchain_newMultiplier": 1.0097654634480615,
@@ -452,7 +452,7 @@
       },
       "onchain_multiplier": {
         "ok": true,
-        "fetched_at": "2026-12-21T17:55:02.599Z",
+        "fetched_at": "2026-12-22T00:34:16.594Z",
         "multiplier": 1.0097654634480615,
         "raw": {
           "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
@@ -460,13 +460,13 @@
           "newMultiplier": "1.0097654634480615",
           "newMultiplierEffectiveTimestamp": 1797562800
         },
-        "slot": 484291393
+        "slot": 484401975
       },
       "multiplier_check": {
         "status": "MATCH",
         "backed": 1.0097654634480615,
         "onchain": 1.0097654634480615,
-        "fetched_at": "2026-12-21T17:55:02.599Z"
+        "fetched_at": "2026-12-22T00:34:16.594Z"
       }
     }
   ]
